@@ -3,25 +3,27 @@
   margin: 0 auto;
   padding: 40px 20px;
   min-height: 100vh;
+  background: var(--bg-primary);
+  transition: background-color 0.3s ease;
 }
 
 .back-button {
-  background: rgba(255, 255, 255, 0.2);
-  border: 2px solid white;
-  color: white;
+  background: var(--bg-primary);
+  border: 2px solid var(--border-color);
+  color: var(--text-primary);
   padding: 12px 24px;
   border-radius: 30px;
-  font-size: 1rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.2rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
   margin-bottom: 40px;
-  backdrop-filter: blur(10px);
 }
 
 .back-button:hover {
-  background: white;
-  color: #667eea;
+  background: var(--text-primary);
+  color: var(--bg-primary);
   transform: translateX(-5px);
 }
 
@@ -30,48 +32,51 @@
   flex-direction: column;
   align-items: center;
   margin-bottom: 60px;
-  color: white;
+  color: var(--text-primary);
 }
 
 .detail-image {
   width: 100%;
   max-width: 500px;
   height: 300px;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background: var(--bg-secondary);
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 40px;
   border-radius: 20px;
   margin-bottom: 30px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  border: 2px solid var(--border-color);
+  box-shadow: 0 8px 24px var(--shadow);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .detail-image img {
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+  filter: drop-shadow(0 4px 8px var(--shadow));
 }
 
 .detail-image.bts-image {
-  background: linear-gradient(135deg, #FF6B9D 0%, #C44569 100%);
+  background: var(--text-primary);
   flex-direction: column;
-  color: white;
+  color: var(--bg-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .detail-image .bts-logo {
-  font-size: 4rem;
-  font-weight: 900;
+  font-family: 'Dancing Script', cursive;
+  font-size: 4.5rem;
+  font-weight: 700;
   letter-spacing: 10px;
   margin-bottom: 15px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .detail-image .bts-name {
-  font-size: 5rem;
+  font-family: 'Dancing Script', cursive;
+  font-size: 5.5rem;
   font-weight: 700;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .detail-title-section {
@@ -79,25 +84,30 @@
 }
 
 .detail-title-section h1 {
-  font-size: 4rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 4.5rem;
   font-weight: 700;
   margin-bottom: 10px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  color: var(--text-primary);
+  transition: color 0.3s ease;
 }
 
 .detail-type {
-  font-size: 1.3rem;
-  opacity: 0.9;
-  font-weight: 300;
-  text-transform: uppercase;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  font-weight: 400;
   letter-spacing: 2px;
+  transition: color 0.3s ease;
 }
 
 .detail-content {
-  background: white;
+  background: var(--bg-primary);
   border-radius: 20px;
   padding: 50px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  border: 2px solid var(--border-color);
+  box-shadow: 0 8px 24px var(--shadow);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .detail-section {
@@ -109,26 +119,30 @@
 }
 
 .detail-section h2 {
-  font-size: 2rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 2.5rem;
   font-weight: 700;
-  color: #2d3748;
+  color: var(--text-primary);
   margin-bottom: 20px;
   padding-bottom: 10px;
-  border-bottom: 3px solid #667eea;
+  border-bottom: 2px solid var(--border-color);
+  transition: color 0.3s ease, border-color 0.3s ease;
 }
 
 .concept-text,
 .redesign-text,
 .typography-text {
-  font-size: 1.1rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.3rem;
   line-height: 1.8;
-  color: #4a5568;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
 }
 
 .concept-text {
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   font-weight: 600;
-  color: #667eea;
+  color: var(--text-primary);
 }
 
 .color-palette {
@@ -155,9 +169,10 @@
 
 .color-code {
   font-size: 0.9rem;
-  color: #718096;
+  color: var(--text-tertiary);
   font-weight: 600;
   font-family: monospace;
+  transition: color 0.3s ease;
 }
 
 .key-elements {
@@ -167,24 +182,28 @@
 }
 
 .key-elements li {
-  font-size: 1.1rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.3rem;
   line-height: 1.8;
-  color: #4a5568;
+  color: var(--text-secondary);
   padding: 15px;
   margin-bottom: 10px;
-  background: #f7fafc;
-  border-left: 4px solid #667eea;
+  background: var(--bg-secondary);
+  border-left: 4px solid var(--border-color);
   border-radius: 5px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
 }
 
 .error-message {
   text-align: center;
-  color: white;
+  color: var(--text-primary);
   padding: 100px 20px;
+  transition: color 0.3s ease;
 }
 
 .error-message h2 {
-  font-size: 2rem;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 2.5rem;
   margin-bottom: 30px;
 }
 

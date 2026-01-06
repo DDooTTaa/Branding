@@ -7,8 +7,7 @@ function Home() {
   return (
     <div className="container">
       <header>
-        <h1>Branding Studio</h1>
-        <p className="subtitle">기존 브랜드를 새롭게 재해석합니다</p>
+        <h1>Reimagining existing brands</h1>
       </header>
 
       <div className="cards-grid">

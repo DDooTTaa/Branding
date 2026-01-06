@@ -13,7 +13,6 @@ function BrandCard({ brand }) {
       </div>
       <div className="card-content">
         <h2>{brand.name}</h2>
-        <p className="brand-type">{brand.type}</p>
         <p className="description">{brand.description}</p>
       </div>
     </div>
